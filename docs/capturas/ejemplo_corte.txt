@@ -1,0 +1,38 @@
+📊 *OPORTUNIDADES MDY — Corte 18/11 14:00*
+
+*Acumulado noviembre* (al 18/11 14:00)
+• *Full Claro Black*: 381 int. | ✅ 110 | ❌ 271 | *28.9%*  (🔺 +6.7 pp vs mes ant.)
+• *Clientes Premium*: 218 int. | ✅ 67 | ❌ 151 | *30.7%*  (🔺 +6.6 pp vs mes ant.)
+• *Total*: 599 int. | ✅ 177 | ❌ 422 | *29.5%*  (🔺 +6.6 pp vs mes ant.)
+
+*Hoy 18/11 hasta las 14:00*
+• Full Claro Black: 22 int. | ✅ 10 | *45.5%*  (ayer a esta hora 25.0% 🔺 +20.5 pp)
+• Clientes Premium: 16 int. | ✅ 8 | *50.0%*  (ayer a esta hora 42.9% 🔺 +7.1 pp)
+• Total: 38 int. | ✅ 18 | *47.4%*  (ayer a esta hora 33.3% 🔺 +14.0 pp)
+
+🏆 *Top 5 cumplidas — Full Claro Black*
+1. Bruno, Elias Ejemplo — 26 (33.8%)
+2. Ana Lucia Prueba — 24 (30.8%)
+3. Diego, Mario Demo — 22 (28.2%)
+4. Carla Ficticia — 19 (27.5%)
+5. Elena Simulada — 19 (24.1%)
+⚠️ *Top 5 desperdicio — Full Claro Black*
+1. Elena Simulada — 60 (24.1%)
+2. Diego, Mario Demo — 56 (28.2%)
+3. Ana Lucia Prueba — 54 (30.8%)
+4. Bruno, Elias Ejemplo — 51 (33.8%)
+5. Carla Ficticia — 50 (27.5%)
+
+🏆 *Top 5 cumplidas — Clientes Premium*
+1. Hugo, Raul Falso — 25 (30.1%)
+2. Gloria Test — 21 (32.3%)
+3. Fabio, Luis Muestra — 21 (30.0%)
+⚠️ *Top 5 desperdicio — Clientes Premium*
+1. Hugo, Raul Falso — 58 (30.1%)
+2. Fabio, Luis Muestra — 49 (30.0%)
+3. Gloria Test — 44 (32.3%)
+
+🔎 *Principales motivos de desperdicio*
+1. Variación - Fallas Técnicas — 114 (27%)
+2. Variación - Estado Del Servicio/Cliente — 111 (26%)
+3. Solicitud Anticipada — 106 (25%)
