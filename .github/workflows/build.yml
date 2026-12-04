@@ -3,7 +3,8 @@ name: Build portable Windows
 # Compila el ejecutable portable para Windows: Python, pandas y matplotlib van
 # dentro, así que el PC de destino no necesita Python, instalación ni permisos
 # de administrador. El .zip queda en "Artifacts" de cada ejecución; con una
-# etiqueta v* (p. ej. v1.0.0) se publica en Releases.
+# etiqueta v* (p. ej. v1.0.0) o al publicar una versión en Releases, el .zip
+# se adjunta a esa versión.
 
 on:
   push:
@@ -11,6 +12,10 @@ on:
     tags: ["v*"]
   pull_request:
   workflow_dispatch:
+  # Al publicar una versión desde la web (Releases → Draft a new release → tag vX.Y.Z)
+  # se compila y el .zip se adjunta a esa versión.
+  release:
+    types: [published]
 
 permissions:
   contents: write
