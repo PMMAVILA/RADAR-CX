@@ -128,9 +128,13 @@ Opciones del CLI: `--config`, `--archivo`, `--eml`, `--prueba`, `--reenviar`, `-
 - **Tamaño**: ~70 MB. Si agregas dependencias, revisa `EXCLUIR` en `build_exe.py`; no metas Qt,
   tkinter ni scipy. El backend de matplotlib debe seguir siendo `Agg`.
 - **Compilación**: PyInstaller no compila de forma cruzada. El `.exe` de Windows lo genera
-  `.github/workflows/build.yml` (Artifacts; con etiqueta `vX.Y.Z` → Releases).
+  `.github/workflows/build.yml` en cada push (queda en Artifacts por 90 días).
   El workflow ejecuta la autoprueba del `.exe` con un PATH **sin Python**: si falla, no se publica.
-- Al cambiar la versión, actualiza `__version__` en `reporte.py`.
+- **Versiones**: al publicar una versión en Releases (`release: published`) o subir una etiqueta
+  `vX.Y.Z`, el workflow adjunta el `.zip` a esa versión. Antes, actualiza `__version__` en
+  `reporte.py`. Las sesiones de Claude Code en la nube **no pueden subir etiquetas** (el proxy las
+  rechaza con 403): no lo intentes ni lo rodees; pide al usuario que publique la versión desde
+  la web (Releases → Draft a new release → tag `vX.Y.Z` → Publish release).
 
 ## 7. Privacidad y seguridad (reglas duras)
 

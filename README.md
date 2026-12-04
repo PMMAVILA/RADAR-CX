@@ -36,7 +36,16 @@ Texto completo de ejemplo: [`docs/capturas/ejemplo_corte.txt`](docs/capturas/eje
 
 ## Descargar el ejecutable
 
-**Actions → "Build portable Windows" → última ejecución → Artifacts → `CorteOportunidades-Windows`.** Si hay versiones publicadas con etiqueta `vX.Y.Z`, también están en **Releases**.
+- **Versión estable (recomendado):** en **[Releases](../../releases)**, descarga `CorteOportunidades-windows-x64.zip` de la última versión. Estas descargas no vencen.
+- **Última compilación:** **Actions → "Build portable Windows" → última ejecución → Artifacts → `CorteOportunidades-Windows`**. Requiere iniciar sesión en GitHub y GitHub la borra a los 90 días.
+
+### Publicar una nueva versión
+
+1. Sube `__version__` en `reporte.py` (por ejemplo, `1.0.1`) y haz push a `main`.
+2. En GitHub: **Releases → Draft a new release → Choose a tag** → escribe `v1.0.1` → *Create new tag on publish* → **Publish release**.
+3. En unos 4 minutos, GitHub Actions compila el `.exe`, lo prueba y adjunta el `.zip` a esa versión.
+
+También se publica si alguien sube una etiqueta `v*` con git.
 
 Descomprime `CorteOportunidades-windows-x64.zip` en la PC donde está Thunderbird:
 
