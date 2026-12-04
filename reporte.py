@@ -260,7 +260,16 @@ def argumentos(argv: list[str] | None = None) -> argparse.Namespace:
     return ap.parse_args(argv)
 
 
+def consola_utf8() -> None:
+    """La consola de Windows usa cp1252/cp850 y no puede mostrar emojis (📊 ✅ ❌):
+    se pasa a UTF-8 para que print() no falle."""
+    for flujo in (sys.stdout, sys.stderr):
+        if flujo and hasattr(flujo, "reconfigure"):
+            flujo.reconfigure(encoding="utf-8", errors="replace")
+
+
 def main() -> None:
+    consola_utf8()
     args = argumentos()
     cargar_credenciales(BASE / "credenciales.env")
     cfg = cargar_config(args.config)
@@ -330,9 +339,7 @@ class _Duplicar:
 
 def ejecutar() -> int:
     """Punto de entrada del .exe: log, manejo de errores y pausa al hacer doble clic."""
-    for flujo in (sys.stdout, sys.stderr):
-        if flujo and hasattr(flujo, "reconfigure"):
-            flujo.reconfigure(encoding="utf-8", errors="replace")
+    consola_utf8()
     args = argumentos()
     log = open(BASE / "log.txt", "a", encoding="utf-8")
     sys.stdout = _Duplicar(sys.__stdout__, log)

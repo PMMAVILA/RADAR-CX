@@ -120,6 +120,8 @@ Opciones del CLI: `--config`, `--archivo`, `--eml`, `--prueba`, `--reenviar`, `-
   (lo usa la tarea programada). Todo lo que se imprime también va a `log.txt`.
 - **Errores**: nunca dejar que el `.exe` se cierre con un traceback sin registrarlo;
   `ejecutar()` captura todo, lo escribe en `log.txt` y devuelve código 1.
+- **Consola de Windows**: usa cp1252/cp850 y no muestra emojis; `consola_utf8()` pasa la salida
+  a UTF-8 al inicio de `main()` y `ejecutar()`. No quitarlo: la compilación falla en Windows sin él.
 - **Credenciales**: `credenciales.env` (CLAVE=valor) junto al `.exe` o variables de entorno.
   Nunca dentro de `config.yaml` ni en el código.
 - **Tarea programada**: `schtasks /Create /SC MINUTE` para el usuario actual (sin admin).
